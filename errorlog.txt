@@ -1,0 +1,304 @@
+time=2025-12-11T10:13:18.412+02:00 level=DEBUG msg="Config loaded successfully"
+time=2025-12-11T10:13:34.172+02:00 level=INFO msg="Docker auth detected" length=3341
+time=2025-12-11T10:13:34.172+02:00 level=DEBUG msg="API request" method=POST path=v2/projects/p-54c541e1/apps url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps requiresAuth=true attempt=1
+time=2025-12-11T10:13:34.172+02:00 level=DEBUG msg="Request body marshalled" size=4079
+time=2025-12-11T10:13:35.124+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=2490 duration=950.993875ms method=POST path=v2/projects/p-54c541e1/apps
+time=2025-12-11T10:13:35.124+02:00 level=INFO msg="API request successful" method=POST path=v2/projects/p-54c541e1/apps statusCode=200 duration=950.993875ms
+time=2025-12-11T10:13:35.885+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:13:35.885+02:00 level=DEBUG msg="Connecting to build logs websocket" url=logstream-api.aws.us-east-1.cerebrium.ai/ws-build-logs projectID=p-54c541e1 buildID=build-9215c027
+time=2025-12-11T10:13:36.299+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1068 duration=414.003875ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:13:36.299+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=414.003875ms
+time=2025-12-11T10:13:36.299+02:00 level=DEBUG msg="Fetched build status" status=waitingForFiles buildId=build-9215c027
+time=2025-12-11T10:13:36.299+02:00 level=DEBUG msg="Build status update" status=waitingForFiles buildId=build-9215c027
+time=2025-12-11T10:13:36.742+02:00 level=INFO msg="Connected to build logs websocket" projectID=p-54c541e1 buildID=build-9215c027
+time=2025-12-11T10:13:37.199+02:00 level=DEBUG msg="Streamed log: " Log:="Starting build build-9215c027"
+time=2025-12-11T10:13:37.299+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:13:37.336+02:00 level=DEBUG msg="Streamed log: " Log:="Zip size: 4.94 Kb"
+time=2025-12-11T10:13:37.482+02:00 level=DEBUG msg="Streamed log: " Log:="Build machine ready in 254ms"
+time=2025-12-11T10:13:37.559+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1064 duration=259.684333ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:13:37.560+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=259.684333ms
+time=2025-12-11T10:13:37.560+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:13:37.560+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:13:38.561+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:13:38.819+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1064 duration=257.865083ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:13:38.819+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=257.865083ms
+time=2025-12-11T10:13:38.819+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:13:38.820+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:13:39.821+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:13:40.073+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1064 duration=252.368291ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:13:40.074+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=252.368291ms
+time=2025-12-11T10:13:40.074+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:13:40.074+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:13:41.074+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:13:41.322+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1064 duration=247.556042ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:13:41.323+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=247.556042ms
+time=2025-12-11T10:13:41.323+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:13:41.323+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:13:42.323+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:13:42.575+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1064 duration=251.408375ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:13:42.575+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=251.408375ms
+time=2025-12-11T10:13:42.575+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:13:42.575+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:13:43.576+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:13:43.833+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1064 duration=257.014875ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:13:43.835+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=257.014875ms
+time=2025-12-11T10:13:43.835+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:13:43.835+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:13:44.836+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:13:45.083+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1064 duration=246.586333ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:13:45.083+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=246.586333ms
+time=2025-12-11T10:13:45.084+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:13:45.084+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:13:46.084+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:13:46.348+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1064 duration=263.267375ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:13:46.348+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=263.267375ms
+time=2025-12-11T10:13:46.348+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:13:46.348+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:13:47.349+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:13:47.608+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1064 duration=259.005625ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:13:47.608+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=259.005625ms
+time=2025-12-11T10:13:47.608+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:13:47.608+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:13:48.609+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:13:48.855+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1064 duration=245.60825ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:13:48.855+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=245.60825ms
+time=2025-12-11T10:13:48.855+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:13:48.855+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:13:49.667+02:00 level=DEBUG msg="Streamed log: " Log:="App built in 12s"
+time=2025-12-11T10:13:49.855+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:13:50.028+02:00 level=DEBUG msg="Streamed log: " Log:="Image size: 321.39 Mb"
+time=2025-12-11T10:13:50.052+02:00 level=DEBUG msg="Streamed log: " Log:="Deploying App..."
+time=2025-12-11T10:13:50.126+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1077 duration=269.92225ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:13:50.126+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=269.92225ms
+time=2025-12-11T10:13:50.126+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:13:50.126+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:13:50.352+02:00 level=DEBUG msg="Streamed log: " Log:="App created. Checking that it starts correctly..."
+time=2025-12-11T10:13:51.126+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:13:51.385+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1107 duration=258.035167ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:13:51.385+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=258.035167ms
+time=2025-12-11T10:13:51.385+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:13:51.385+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:13:52.386+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:13:52.646+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1107 duration=260.360583ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:13:52.647+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=260.360583ms
+time=2025-12-11T10:13:52.647+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:13:52.647+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:13:53.647+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:13:53.898+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1107 duration=251.223458ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:13:53.899+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=251.223458ms
+time=2025-12-11T10:13:53.899+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:13:53.899+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:13:54.899+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:13:55.162+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1107 duration=262.463458ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:13:55.162+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=262.463458ms
+time=2025-12-11T10:13:55.162+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:13:55.162+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:13:55.396+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:54.842443 main.go:21: Test log before ready 0"
+time=2025-12-11T10:13:55.410+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:54.943594 main.go:21: Test log before ready 1"
+time=2025-12-11T10:13:55.410+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:55.043846 main.go:21: Test log before ready 2"
+time=2025-12-11T10:13:55.410+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:55.144052 main.go:21: Test log before ready 3"
+time=2025-12-11T10:13:55.587+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:55.244260 main.go:21: Test log before ready 4"
+time=2025-12-11T10:13:55.587+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:55.344484 main.go:21: Test log before ready 5"
+time=2025-12-11T10:13:55.835+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:55.444719 main.go:21: Test log before ready 6"
+time=2025-12-11T10:13:55.836+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:55.544955 main.go:21: Test log before ready 7"
+time=2025-12-11T10:13:55.839+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:55.645125 main.go:21: Test log before ready 8"
+time=2025-12-11T10:13:56.088+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:55.745365 main.go:21: Test log before ready 9"
+time=2025-12-11T10:13:56.091+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:55.845581 main.go:21: Test log before ready 10"
+time=2025-12-11T10:13:56.163+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:13:56.335+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:55.945800 main.go:21: Test log before ready 11"
+time=2025-12-11T10:13:56.337+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:56.046026 main.go:21: Test log before ready 12"
+time=2025-12-11T10:13:56.339+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:56.146268 main.go:21: Test log before ready 13"
+time=2025-12-11T10:13:56.419+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1107 duration=256.452375ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:13:56.419+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=256.452375ms
+time=2025-12-11T10:13:56.419+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:13:56.419+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:13:56.588+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:56.246487 main.go:21: Test log before ready 14"
+time=2025-12-11T10:13:56.588+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:56.346709 main.go:21: Test log before ready 15"
+time=2025-12-11T10:13:56.839+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:56.446929 main.go:21: Test log before ready 16"
+time=2025-12-11T10:13:56.839+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:56.547129 main.go:21: Test log before ready 17"
+time=2025-12-11T10:13:56.839+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:56.647356 main.go:21: Test log before ready 18"
+time=2025-12-11T10:13:57.089+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:56.747564 main.go:21: Test log before ready 19"
+time=2025-12-11T10:13:57.089+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:56.847762 main.go:21: Test log before ready 20"
+time=2025-12-11T10:13:57.336+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:56.947953 main.go:21: Test log before ready 21"
+time=2025-12-11T10:13:57.337+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:57.048125 main.go:21: Test log before ready 22"
+time=2025-12-11T10:13:57.339+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:57.148347 main.go:21: Test log before ready 23"
+time=2025-12-11T10:13:57.420+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:13:57.586+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:57.248557 main.go:21: Test log before ready 24"
+time=2025-12-11T10:13:57.589+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:57.348759 main.go:21: Test log before ready 25"
+time=2025-12-11T10:13:57.671+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1107 duration=250.929917ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:13:57.671+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=250.929917ms
+time=2025-12-11T10:13:57.671+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:13:57.671+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:13:57.836+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:57.448945 main.go:21: Test log before ready 26"
+time=2025-12-11T10:13:57.837+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:57.549168 main.go:21: Test log before ready 27"
+time=2025-12-11T10:13:57.839+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:57.649387 main.go:21: Test log before ready 28"
+time=2025-12-11T10:13:58.100+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:57.749604 main.go:21: Test log before ready 29"
+time=2025-12-11T10:13:58.100+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:57.849822 main.go:21: Test log before ready 30"
+time=2025-12-11T10:13:58.352+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:57.950052 main.go:21: Test log before ready 31"
+time=2025-12-11T10:13:58.352+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:58.050270 main.go:21: Test log before ready 32"
+time=2025-12-11T10:13:58.352+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:58.150491 main.go:21: Test log before ready 33"
+time=2025-12-11T10:13:58.585+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:58.250710 main.go:21: Test log before ready 34"
+time=2025-12-11T10:13:58.587+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:58.350926 main.go:21: Test log before ready 35"
+time=2025-12-11T10:13:58.672+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:13:58.837+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:58.451142 main.go:21: Test log before ready 36"
+time=2025-12-11T10:13:58.838+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:58.551368 main.go:21: Test log before ready 37"
+time=2025-12-11T10:13:58.839+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:58.651576 main.go:21: Test log before ready 38"
+time=2025-12-11T10:13:58.927+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1107 duration=254.825416ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:13:58.927+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=254.825416ms
+time=2025-12-11T10:13:58.927+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:13:58.927+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:13:59.086+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:58.751774 main.go:21: Test log before ready 39"
+time=2025-12-11T10:13:59.086+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:58.851964 main.go:21: Test log before ready 40"
+time=2025-12-11T10:13:59.343+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:58.952157 main.go:21: Test log before ready 41"
+time=2025-12-11T10:13:59.343+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:59.052358 main.go:21: Test log before ready 42"
+time=2025-12-11T10:13:59.343+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:59.152567 main.go:21: Test log before ready 43"
+time=2025-12-11T10:13:59.588+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:59.252773 main.go:21: Test log before ready 44"
+time=2025-12-11T10:13:59.589+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:59.352983 main.go:21: Test log before ready 45"
+time=2025-12-11T10:13:59.836+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:59.453187 main.go:21: Test log before ready 46"
+time=2025-12-11T10:13:59.845+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:59.553388 main.go:21: Test log before ready 47"
+time=2025-12-11T10:13:59.845+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:59.653584 main.go:21: Test log before ready 48"
+time=2025-12-11T10:13:59.928+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:14:00.085+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:59.753778 main.go:21: Test log before ready 49"
+time=2025-12-11T10:14:00.087+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:59.853975 main.go:21: Test log before ready 50"
+time=2025-12-11T10:14:00.177+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1107 duration=248.880458ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:14:00.178+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=248.880458ms
+time=2025-12-11T10:14:00.178+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:14:00.178+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:14:00.336+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:13:59.954175 main.go:21: Test log before ready 51"
+time=2025-12-11T10:14:00.344+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:00.054372 main.go:21: Test log before ready 52"
+time=2025-12-11T10:14:00.344+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:00.154573 main.go:21: Test log before ready 53"
+time=2025-12-11T10:14:00.586+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:00.254772 main.go:21: Test log before ready 54"
+time=2025-12-11T10:14:00.586+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:00.354978 main.go:21: Test log before ready 55"
+time=2025-12-11T10:14:00.839+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:00.455183 main.go:21: Test log before ready 56"
+time=2025-12-11T10:14:00.839+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:00.555384 main.go:21: Test log before ready 57"
+time=2025-12-11T10:14:00.841+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:00.655576 main.go:21: Test log before ready 58"
+time=2025-12-11T10:14:01.087+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:00.755778 main.go:21: Test log before ready 59"
+time=2025-12-11T10:14:01.091+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:00.855986 main.go:21: Test log before ready 60"
+time=2025-12-11T10:14:01.179+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:14:01.335+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:00.956194 main.go:21: Test log before ready 61"
+time=2025-12-11T10:14:01.336+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:01.056396 main.go:21: Test log before ready 62"
+time=2025-12-11T10:14:01.338+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:01.156590 main.go:21: Test log before ready 63"
+time=2025-12-11T10:14:01.429+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1107 duration=249.928458ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:14:01.429+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=249.928458ms
+time=2025-12-11T10:14:01.429+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:14:01.429+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:14:01.601+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:01.256784 main.go:21: Test log before ready 64"
+time=2025-12-11T10:14:01.601+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:01.356982 main.go:21: Test log before ready 65"
+time=2025-12-11T10:14:01.860+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:01.457190 main.go:21: Test log before ready 66"
+time=2025-12-11T10:14:01.861+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:01.557397 main.go:21: Test log before ready 67"
+time=2025-12-11T10:14:01.861+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:01.657618 main.go:21: Test log before ready 68"
+time=2025-12-11T10:14:02.100+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:01.757812 main.go:21: Test log before ready 69"
+time=2025-12-11T10:14:02.100+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:01.858001 main.go:21: Test log before ready 70"
+time=2025-12-11T10:14:02.336+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:01.958201 main.go:21: Test log before ready 71"
+time=2025-12-11T10:14:02.336+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:02.058406 main.go:21: Test log before ready 72"
+time=2025-12-11T10:14:02.339+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:02.158623 main.go:21: Test log before ready 73"
+time=2025-12-11T10:14:02.430+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:14:02.593+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:02.258839 main.go:21: Test log before ready 74"
+time=2025-12-11T10:14:02.594+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:02.359056 main.go:21: Test log before ready 75"
+time=2025-12-11T10:14:02.681+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1107 duration=250.792042ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:14:02.681+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=250.792042ms
+time=2025-12-11T10:14:02.681+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:14:02.682+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:14:02.836+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:02.459266 main.go:21: Test log before ready 76"
+time=2025-12-11T10:14:02.838+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:02.559471 main.go:21: Test log before ready 77"
+time=2025-12-11T10:14:02.839+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:02.659666 main.go:21: Test log before ready 78"
+time=2025-12-11T10:14:03.086+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:02.759857 main.go:21: Test log before ready 79"
+time=2025-12-11T10:14:03.087+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:02.860051 main.go:21: Test log before ready 80"
+time=2025-12-11T10:14:03.338+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:02.960259 main.go:21: Test log before ready 81"
+time=2025-12-11T10:14:03.339+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:03.060470 main.go:21: Test log before ready 82"
+time=2025-12-11T10:14:03.342+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:03.160696 main.go:21: Test log before ready 83"
+time=2025-12-11T10:14:03.586+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:03.260907 main.go:21: Test log before ready 84"
+time=2025-12-11T10:14:03.586+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:03.361116 main.go:21: Test log before ready 85"
+time=2025-12-11T10:14:03.682+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:14:03.841+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:03.461318 main.go:21: Test log before ready 86"
+time=2025-12-11T10:14:03.841+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:03.561516 main.go:21: Test log before ready 87"
+time=2025-12-11T10:14:03.842+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:03.663079 main.go:21: Test log before ready 88"
+time=2025-12-11T10:14:03.937+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1107 duration=254.901958ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:14:03.937+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=254.901958ms
+time=2025-12-11T10:14:03.938+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:14:03.938+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:14:04.088+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:03.763275 main.go:21: Test log before ready 89"
+time=2025-12-11T10:14:04.089+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:03.863493 main.go:21: Test log before ready 90"
+time=2025-12-11T10:14:04.336+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:03.963716 main.go:21: Test log before ready 91"
+time=2025-12-11T10:14:04.344+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:04.063981 main.go:21: Test log before ready 92"
+time=2025-12-11T10:14:04.347+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:04.164234 main.go:21: Test log before ready 93"
+time=2025-12-11T10:14:04.589+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:04.264463 main.go:21: Test log before ready 94"
+time=2025-12-11T10:14:04.589+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:04.364707 main.go:21: Test log before ready 95"
+time=2025-12-11T10:14:04.836+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:04.464928 main.go:21: Test log before ready 96"
+time=2025-12-11T10:14:04.838+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:04.565155 main.go:21: Test log before ready 97"
+time=2025-12-11T10:14:04.841+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:04.665371 main.go:21: Test log before ready 98"
+time=2025-12-11T10:14:04.939+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:14:05.085+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:04.765587 main.go:21: Test log before ready 99"
+time=2025-12-11T10:14:05.087+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:04.865782 main.go:21: Test log before ready 100"
+time=2025-12-11T10:14:05.194+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1107 duration=254.704167ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:14:05.194+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=254.704167ms
+time=2025-12-11T10:14:05.194+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:14:05.194+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:14:05.340+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:04.965992 main.go:21: Test log before ready 101"
+time=2025-12-11T10:14:05.340+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:05.066239 main.go:21: Test log before ready 102"
+time=2025-12-11T10:14:05.349+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:05.166437 main.go:21: Test log before ready 103"
+time=2025-12-11T10:14:05.588+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:05.266635 main.go:21: Test log before ready 104"
+time=2025-12-11T10:14:05.588+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:05.366831 main.go:21: Test log before ready 105"
+time=2025-12-11T10:14:05.836+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:05.467026 main.go:21: Test log before ready 106"
+time=2025-12-11T10:14:05.837+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:05.567233 main.go:21: Test log before ready 107"
+time=2025-12-11T10:14:05.839+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:05.667420 main.go:21: Test log before ready 108"
+time=2025-12-11T10:14:06.089+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:05.767622 main.go:21: Test log before ready 109"
+time=2025-12-11T10:14:06.089+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:05.867821 main.go:21: Test log before ready 110"
+time=2025-12-11T10:14:06.195+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:14:06.337+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:05.968012 main.go:21: Test log before ready 111"
+time=2025-12-11T10:14:06.337+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:06.068204 main.go:21: Test log before ready 112"
+time=2025-12-11T10:14:06.342+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:06.168401 main.go:21: Test log before ready 113"
+time=2025-12-11T10:14:06.443+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1107 duration=247.918542ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:14:06.444+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=247.918542ms
+time=2025-12-11T10:14:06.444+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:14:06.444+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:14:06.592+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:06.268591 main.go:21: Test log before ready 114"
+time=2025-12-11T10:14:06.592+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:06.368779 main.go:21: Test log before ready 115"
+time=2025-12-11T10:14:06.841+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:06.468970 main.go:21: Test log before ready 116"
+time=2025-12-11T10:14:06.841+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:06.569159 main.go:21: Test log before ready 117"
+time=2025-12-11T10:14:06.845+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:06.669358 main.go:21: Test log before ready 118"
+time=2025-12-11T10:14:07.088+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:06.769549 main.go:21: Test log before ready 119"
+time=2025-12-11T10:14:07.089+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:06.869737 main.go:21: Test log before ready 120"
+time=2025-12-11T10:14:07.342+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:06.969925 main.go:21: Test log before ready 121"
+time=2025-12-11T10:14:07.342+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:07.070109 main.go:21: Test log before ready 122"
+time=2025-12-11T10:14:07.343+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:07.170298 main.go:21: Test log before ready 123"
+time=2025-12-11T10:14:07.444+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:14:07.588+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:07.270488 main.go:21: Test log before ready 124"
+time=2025-12-11T10:14:07.594+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:07.370683 main.go:21: Test log before ready 125"
+time=2025-12-11T10:14:07.696+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1107 duration=251.180792ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:14:07.696+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=251.180792ms
+time=2025-12-11T10:14:07.696+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:14:07.696+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:14:07.858+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:07.470874 main.go:21: Test log before ready 126"
+time=2025-12-11T10:14:07.859+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:07.571048 main.go:21: Test log before ready 127"
+time=2025-12-11T10:14:07.859+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:07.671238 main.go:21: Test log before ready 128"
+time=2025-12-11T10:14:08.093+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:07.771431 main.go:21: Test log before ready 129"
+time=2025-12-11T10:14:08.094+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:07.871625 main.go:21: Test log before ready 130"
+time=2025-12-11T10:14:08.338+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:07.971817 main.go:21: Test log before ready 131"
+time=2025-12-11T10:14:08.345+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:08.072008 main.go:21: Test log before ready 132"
+time=2025-12-11T10:14:08.345+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:08.172195 main.go:21: Test log before ready 133"
+time=2025-12-11T10:14:08.419+02:00 level=DEBUG msg="API request" method=DELETE path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:14:08.595+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:08.272380 main.go:21: Test log before ready 134"
+time=2025-12-11T10:14:08.595+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:08.372570 main.go:21: Test log before ready 135"
+time=2025-12-11T10:14:08.697+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:14:08.839+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:08.472766 main.go:21: Test log before ready 136"
+time=2025-12-11T10:14:08.839+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:08.572958 main.go:21: Test log before ready 137"
+time=2025-12-11T10:14:08.839+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:08.673144 main.go:21: Test log before ready 138"
+time=2025-12-11T10:14:08.960+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1107 duration=262.432041ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:14:08.960+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=262.432041ms
+time=2025-12-11T10:14:08.960+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:14:08.960+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:14:09.091+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:08.773330 main.go:21: Test log before ready 139"
+time=2025-12-11T10:14:09.091+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:08.873517 main.go:21: Test log before ready 140"
+time=2025-12-11T10:14:09.341+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:08.973704 main.go:21: Test log before ready 141"
+time=2025-12-11T10:14:09.341+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:09.073894 main.go:21: Test log before ready 142"
+time=2025-12-11T10:14:09.341+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:09.174110 main.go:21: Test log before ready 143"
+time=2025-12-11T10:14:09.587+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:09.274296 main.go:21: Test log before ready 144"
+time=2025-12-11T10:14:09.589+02:00 level=DEBUG msg="Streamed log: " Log:="2025/12/11 08:14:09.374482 main.go:21: Test log before ready 145"
+time=2025-12-11T10:14:09.962+02:00 level=DEBUG msg="API request" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 url=https://rest.cerebrium.ai/v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 requiresAuth=true attempt=1
+time=2025-12-11T10:14:10.212+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=1107 duration=249.894666ms method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:14:10.212+02:00 level=INFO msg="API request successful" method=GET path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=249.894666ms
+time=2025-12-11T10:14:10.212+02:00 level=DEBUG msg="Fetched build status" status=building buildId=build-9215c027
+time=2025-12-11T10:14:10.212+02:00 level=DEBUG msg="Build status update" status=building buildId=build-9215c027
+time=2025-12-11T10:14:10.554+02:00 level=DEBUG msg="API response" statusCode=200 responseSize=95 duration=2.134841583s method=DELETE path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027
+time=2025-12-11T10:14:10.554+02:00 level=INFO msg="API request successful" method=DELETE path=v2/projects/p-54c541e1/apps/p-54c541e1-log-generator/builds/build-9215c027 statusCode=200 duration=2.134841583s
